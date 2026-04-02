@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QR Scanner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1 class="title">Последний QR-код</h1>
+      <div id="lastCode" class="code" aria-live="polite">—</div>
+
+      <input
+        id="scanInput"
+        class="scan-input"
+        type="text"
+        inputmode="text"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Сканируйте QR-код…"
+        aria-label="Сканируемый код"
+      />
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
